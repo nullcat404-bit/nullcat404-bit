@@ -1,6 +1,6 @@
-# Hi, I'm nullcat 🐱
+# Hi, I'm shadowkitten 🐱
 
-Roblox scripter. I write game systems in Luau with a clear client-server split, saved player data and server-side checks.
+Roblox scripter, **shadowkitten** on Roblox. I write game systems in Luau with a clear client-server split, saved player data and server-side checks.
 
 <!-- TODO: add your Roblox profile, DevForum and Discord links here -->
 
